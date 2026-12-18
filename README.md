@@ -1,6 +1,6 @@
 # 📦 Sistema Integrado de Compras: MRP de Alumínio + Forecast Cambial (SARIMA)
 
-![CI Pipeline](https://github.com/SEU_USUARIO/aluminio_stremilit/actions/workflows/ci.yml/badge.svg)
+![CI Pipeline](https://github.com/AgeuSantana/Aluminio_streamlit/actions/workflows/ci.yml/badge.svg)
 ![Python Version](https://img.shields.io/badge/python-3.11%20%7C%203.13-blue.svg)
 ![Framework](https://img.shields.io/badge/framework-Streamlit-red.svg)
 ![Tests](https://img.shields.io/badge/tests-7%20passed-brightgreen.svg)
@@ -31,7 +31,7 @@ Este projeto automatiza a identificação do momento ótimo de emissão de pedid
 O código adota o princípio de separação de responsabilidades (*Clean Architecture* aplicada a dashboards analíticos):
 
 ```text
-aluminio_stremilit/
+Aluminio_streamlit/
 │
 ├── app.py                  # Orquestrador da aplicação Streamlit
 ├── requirements.txt        # Dependências do projeto
